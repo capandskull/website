@@ -12,7 +12,6 @@ $ php -S localhost:8000
 
 ### Primary
 - Feature parity with original site
-- Sort skull names alphabetically by last name
 
 ### Secondary
 - Filter by time or decade.

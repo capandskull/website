@@ -1,98 +1,31 @@
-<div class="gray-background white-text">
-  <section class="wow fadeIn animated">
-    <div class="container NoticiaText upper-padding">
-      <div class="col-md-8 col-md-offset-2">
-        <div class="page-header center">
-          <h1>
-            Apply now
-            <small class="apply-small">
-            </small>
-          </h1>
-        </div>
-        <div class="panel panel-default">
-          <div class="panel-heading">
-            <h3 class="panel-title center">
-              Richard M. Hale Cap & Skull Scholarship
-            </h3>
-          </div>
-          <div class="panel-body black-text">
-            On an annual basis, the Cap & Skull Society awards the Richard M. Hale 
-            Cap & Skull Memorial Scholarship to rising juniors exhibiting the qualities 
-            of academic excellence and extracurricular involvement early in their 
-            college careers, regardless of financial need.
-            <br />
-            <br />
-            To be eligible for the Scholarship, students must:
-            <ol>
-              <li>
-                achieve a minimum 3.0 cumulative grade point average after the first 
-                term of their sophomore year (December 2025)
-              </li>
-              <li>
-                be enrolled in an undergraduate school at Rutgers - New Brunswick
-              </li>
-            </ol>
-            <br />
-            <a id="application-clicked" href="../../storage/Hale_Scholarship_Application_2026.docx">
-              <span class="glyphicon glyphicon-download-alt" aria-hidden="true">
-              </span>
-              To apply for the Richard M. Hale Cap & Skull Memorial Scholarship, click 
-              here to download the application.
-            </a>
-            <br />
-            <br />
-            All applications must be received by 5PM on 
-            <b>
-              Friday, July 31st, 2026.
-            </b>
-            Applications must be submitted as a Microsoft Word Document via email to 
-            capandskullscholarship1766@gmail.com. Late applications will not be 
-            accepted. No exceptions.
-            <br />
-            <br />
-            Questions about the Richard M. Hale Cap & Skull Memorial Scholarship may 
-            be addressed to Anirudh Thuppul at capandskullscholarship1766@gmail.com.
-          </div>
-        </div>
-      </div>
+<article class="page-shell scholarship-page">
+  <header class="page-heading">
+    <h1>Richard M. Hale<br>Memorial Scholarship</h1>
+  </header>
+  <div class="scholarship-layout">
+    <div class="scholarship-copy">
+      <section aria-labelledby="purpose-title">
+        <h2 id="purpose-title">Purpose</h2>
+    <p class="scholarship-intro">An annual scholarship for rising juniors at Rutgers–New Brunswick who exhibit academic excellence and extracurricular involvement, regardless of financial need. <strong>This application is separate from selection for society membership.</strong></p>
+      </section>
+      <section aria-labelledby="eligibility-title">
+        <h2 id="eligibility-title">Eligibility</h2>
+        <p>For the 2026 application cycle, students must:</p>
+        <ul class="eligibility-list">
+          <li>Achieve a minimum 3.0 cumulative GPA after the first term of their sophomore year (December 2025).</li>
+          <li>Be enrolled in an undergraduate school at Rutgers–New Brunswick.</li>
+        </ul>
+      </section>
+      <section aria-labelledby="questions-title">
+        <h2 id="questions-title">Questions & Submissions</h2>
+        <p>Contact Anirudh Thuppul at <a href="mailto:capandskullscholarship1766@gmail.com">capandskullscholarship1766@gmail.com</a>.</p>
+      </section>
     </div>
-  </section>
-</div>
-
-  <script type="text/javascript">
-    $("#application-clicked").click(function() {
-      $.ajax({
-        url:'/api/v0.1/statistics',
-        data: 'href=' + $(this).attr('href').replace(" ", "%20"),
-        type:'POST',
-        success: function(data) {
-        },
-        fail: function(data) {
-        }
-      })
-    });
-    $(document).ready(function() {
-      console.log($("#application-clicked").attr("href"));
-      $("#apply-result").hide();
-      var email = "";
-      $('#application-form').ajaxForm({
-        success: function(res, status, xhr, form) {
-          $("#apply-result").attr('class', 'alert alert-success center');
-          $("#apply-result").html("Successfully applied! Please check " + email + " for your confirmation email.");
-          $("#submit-application").removeClass('disabled');
-        },
-        error: function(data) {
-          $("#apply-result").attr('class', 'alert alert-danger center');
-          $("#apply-result").html("Error - please try again or email dummyemail for help.");
-          $("#submit-application").removeClass('disabled');
-        }
-      });
-      $("#submit-application").click(function() {
-        email = $("#email-address").val();
-        $("#apply-result").html("Uploading...<img src=\"/static/img/spinner2.gif\" alt=\"Spinner\" height=\"20\" width=\"20\">");
-        $("#apply-result").attr("class", "alert alert-warning center");
-        $("#apply-result").fadeIn();
-        $("#submit-application").addClass('disabled');
-      });
-    });
-  </script>
+    <aside class="application-panel" aria-labelledby="application-title">
+      <span id="scholarship-status" class="closure-stamp">CLOSED</span>
+      <h2 id="application-title">Application</h2>
+      <dl><dt>Deadline</dt><dd><time datetime="2026-07-31T17:00:00-04:00">July 31, 2026 · 5 p.m. ET</time></dd><dt>Application format</dt><dd>Microsoft Word document</dd></dl>
+      <a class="button-link" href="storage/Hale_Scholarship_Application_2026.docx" download="Hale_Scholarship_Application_2026.docx">Download form <span aria-hidden="true">↓</span></a>
+    </aside>
+  </div>
+</article>

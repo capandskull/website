@@ -1,182 +1,33 @@
-<!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" ng-app="csApp" ng-model="MasterController">
+<!doctype html>
+<html lang="en">
   <head>
-    <!-- Meta tags -->
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta http-equiv="cache-control" content="no-cache">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no" />
-    <meta name="author" content="Cap & Skull Senior Honor Society" />
-    <meta name="description" content="Cap & Skull Senior Honor Society" />
-    <meta name="keywords"  content="" />
-    <meta name="Resource-type" content="Document" />
-
-    <!-- Icons -->
-    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
-    <link rel="manifest" href="icons/site.webmanifest">
-    <link rel="mask-icon" href="icons/safari-pinned-tab.svg" color="#5bbad5">
-    <link rel="shortcut icon" href="icons/favicon.ico">
-    <meta name="msapplication-TileColor" content="#da532c">
-    <meta name="msapplication-config" content="icons/browserconfig.xml">
-    <meta name="theme-color" content="#ffffff">
-
-    <title>
-        Cap & Skull Senior Honor Society
-    </title>
-
-    <!-- Libraries -->
-    <!-- JS -->
-    <script type="text/javascript" src="js/lib/jquery.js"></script>
-    <script type="text/javascript" src="js/lib/bootstrap.min.js"></script>
-    <script type="text/javascript" src="js/lib/jquery-ui.js"></script>
-    <script type="text/javascript" src="js/lib/jquery.easing.min.js"></script>
-    <script type="text/javascript" src="js/lib/jquery.form.js"></script>
-    <script type="text/javascript" src="js/lib/list.js"></script>
-    <script type="text/javascript" src="js/lib/scripts.js"></script>
-    <script type="text/javascript" src="js/lib/scrolling-nav.js"></script>
-    <script type="text/javascript" src="js/lib/wow.js"></script>
-
-    <!-- CSS -->
-    <link type="text/css" rel="stylesheet" href="css/animate.css">
-    <link type="text/css" rel="stylesheet" href="css/bootstrap.min.css">
-    <link type="text/css" rel="stylesheet" href="css/jquery-ui.css">
-    <link type="text/css" rel="stylesheet" href="css/scrolling-nav.css">
-    <link type="text/css" rel="stylesheet" href="css/styles.css">
-
-    <!-- AngularJS -->
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.6.1/angular.min.js"></script>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.6.1/angular-route.min.js"></script>
-    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.6.1/angular-cookies.min.js"></script>
-    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.1/angular-sanitize.js"></script>
-
-    <script type="text/javascript" src="js/controllers/ApplyController.js"></script>
-    <script type="text/javascript" src="js/controllers/HistoryController.js"></script>
-    <script type="text/javascript" src="js/controllers/HomeController.js"></script>
-    <script type="text/javascript" src="js/controllers/SkullsController.js"></script>
-    <script type="text/javascript" src="js/controllers/EventsController.js"></script>
-    <script type="text/javascript" src="js/controllers/120Controller.js"></script>
-    <script type="text/javascript" src="js/controllers/MasterController.js"></script>
-    <script type="text/javascript" src="js/controllers/AwardsController.js"></script>
-
-
-    <script type="text/javascript" src="js/services/DataService.js"></script>
-
-    <script type="text/javascript" src="js/app.js"></script>
-
-    <!-- Initialize  -->
-    <script type="text/javascript">
-        $(document).ready(function() {
-            // Set up WOW object, initialize.
-            var wow = new WOW({
-                mobile: false
-            });
-            wow.init();
-
-            // Set up max year on skull search.
-            $("#skull-year").attr("max", (new Date()).getFullYear());
-        });
-    </script>
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cap & Skull, Rutgers University's senior honor society. History, spirit, and tradition since 1900.">
+    <meta name="theme-color" content="#000000">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; font-src 'self' data:; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <link rel="icon" href="icons/favicon.ico">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/app.js" defer></script>
+    <title>Cap & Skull — Rutgers Senior Honor Society</title>
   </head>
-
-  <!-- Body -->
-  <body id="page-top" data-spy="scroll" data-target=".navbar-fixed-top">
-
-    <!-- Navigation -->
-    <nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
-        <div class="container">
-            <!-- Navbar header -->
-            <div class="navbar-header page-scroll">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
-                    <span class="sr-only">
-                        Toggle navigation
-                    </span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand page-scroll NoticiaText" href="/">
-                    Cap & Skull
-                </a>
-            </div>
-            <!-- Collapsible Navbar -->
-            <div class="collapse navbar-collapse navbar-ex1-collapse">
-                <!-- Navbar left -->
-                <ul class="nav navbar-nav">
-                    <li>
-                        <a class="page-scroll NoticiaText" href="#!/history" ui-sref="history" data-target="#history">
-                            History
-                        </a>
-                    </li>
-                    <li>
-                        <a class="page-scroll NoticiaText" href="#!/skulls" ui-sref="skulls" data-target="#skulls">
-                            Skulls
-                        </a>
-                    </li>
-                    <li>
-                        <a class="page-scroll NoticiaText" href="#!/events" ui-sref="events" data-target="#events">
-                            Events
-                        </a>
-                    </li>
-                    <li>
-                        <a class="page-scroll NoticiaText" href="#!/120" ui-sref="120" data-target="#120">
-                            Founder's Day
-                        </a>
-                    </li>
-                </ul>
-                <ul class="nav navbar-nav">
-                    <!-- If on the Skulls page, show search. -->
-                    <li ng-if="$rootScope.title == 'Skulls'">
-                        <div class="navbar-form navbar-left form-horizontal wow fadeIn animated" role="search">
-                            <div class="form-group" style="margin:auto;display:inline-block !important;margin-right:5px">
-                                <input type="number" id="skull-year" class="form-control center" placeholder="1900" min="1900">
-                            </div>
-                            <button type="submit" id="skull-search" class="btn btn-default">
-                                <span class="glyphicon glyphicon-search" aria-hidden="true">
-                                </span>
-                            </button>
-                            <span style="margin-left:5px">
-                                <button class="btn btn-danger top">
-                                    Back to Top
-                                </button>
-                            </span>
-                            <span>
-                                <button type="button" class="btn btn-warning" data-toggle="modal" data-target="#myModal">
-                                    Honorary Skulls
-                                </button>
-                            </span>
-                        </div>
-                    </li>
-                </ul>
-                <!-- Navbar right -->
-                <ul class="nav navbar-nav navbar-right">
-                        <div ng-if="$rootScope.title == 'Skulls'" class="navbar-form navbar-left wow fadeIn animated">
-                        </div>
-                    <li>
-                        <!-- For the standard app -->
-                        <!--a class="NoticiaText-Bold apply-now" href="https://forms.gle/YCD6EqPJZnDfUtTM9" target="_BLANK">
-                            Apply Now!
-                        </a-->
-
-                        <!-- For the Hale Scholarship app -->
-                        <a class="NoticiaText-Bold apply-now" href="#!/hale" ui-sref="hale" data-target="#hale">
-                            Apply for the Richard M. Hale Cap & Skull Memorial Scholarship
-                        </a>
-                    </li>
-                    <!--
-                    <li>
-                        <a class="NoticiaText" target="_BLANK" href="https://securelb.imodules.com/s/896/Foundation/hybrid/oneCol.aspx?sid=896&gid=1&pgid=2138&bledit=1&dids=1028.1029.1030.1031&sort=1">
-                            Support
-                        </a>
-                    </li>
-                    -->
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <ng-view></ng-view>
-
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wordmark">Cap & Skull<span>Rutgers University · Est. 1900</span></div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">+</span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#!/" data-route="home">About</a>
+        <a href="#!/history" data-route="history">History</a>
+        <a href="#!/skulls" data-route="skulls">Skulls</a>
+        <a href="#!/hale" data-route="hale">Hale Scholarship</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1" aria-live="polite"></main>
+    <noscript><p class="page-shell">Please enable JavaScript to browse the society's history, directory, and scholarship information. Contact <a href="mailto:ru.capandskull@gmail.com">ru.capandskull@gmail.com</a> for assistance.</p></noscript>
+    <footer class="site-footer">
+      <p class="society-motto"><span>HISTORY</span><span class="motto-dot" aria-hidden="true">·</span><span>SPIRIT</span><span class="motto-dot" aria-hidden="true">·</span><span>TRADITION</span></p>
+    </footer>
   </body>
 </html>
