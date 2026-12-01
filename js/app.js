@@ -1,3 +1,4 @@
+
 /* Static, dependency-free site. Existing hashbang links remain valid. */
 (function () {
   'use strict';
@@ -18,7 +19,7 @@
 
   function readJSON(path) {
     if (!dataCache[path]) {
-      dataCache[path] = fetch(path).then(function (response) {
+      dataCache[path] = fetch(path, { cache: 'no-cache' }).then(function (response) {
         if (!response.ok) throw new Error('Unable to load ' + path);
         return response.json();
       }).catch(function (error) {
@@ -85,7 +86,7 @@
     });
     main.setAttribute('aria-busy', 'true');
     try {
-      var response = await fetch('js/views/' + route.view + '.html');
+      var response = await fetch('js/views/' + route.view + '.html', { cache: 'no-cache' });
       if (!response.ok) throw new Error('Page unavailable');
       var html = await response.text();
       if (ticket !== navigation) return;
