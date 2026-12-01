@@ -6,7 +6,8 @@
     '/': { view: 'home', title: 'Rutgers Senior Honor Society' },
     '/history': { view: 'history', title: 'History' },
     '/skulls': { view: 'skulls', title: 'Skulls' },
-    '/hale': { view: 'hale', title: 'Richard M. Hale Memorial Scholarship' }
+    '/hale': { view: 'hale', title: 'Richard M. Hale Memorial Scholarship' },
+    '/apply': { view: 'apply', title: 'Class of 2028 Application' }
   };
   var main = document.getElementById('main');
   var menu = document.querySelector('.menu-toggle');
